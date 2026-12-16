@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use WPT in your research, please cite the paper below."
+title: "Wisevolve Potential Trainer (WPT)"
+type: software
+authors:
+  - family-names: Bu
+    given-names: Hekai
+  - family-names: Fan
+    given-names: Zheyong
+url: "https://github.com/Wisevolve/Wisevolve-Potential-Trainer"
+preferred-citation:
+  type: article
+  title: "Wisevolve Potential Trainer: Sub-Hour Training of NEP and qNEP Models on a Single GPU"
+  authors:
+    - family-names: Bu
+      given-names: Hekai
+    - family-names: Fan
+      given-names: Zheyong
+  journal: "arXiv preprint arXiv:2612.21088"
+  year: 2026
+  doi: "10.48550/arXiv.2612.21088"
+  url: "https://arxiv.org/abs/2612.21088"
