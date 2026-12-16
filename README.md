@@ -14,14 +14,17 @@ Hekai Bu and Zheyong Fan. [*Wisevolve Potential Trainer: Sub-Hour Training of NE
 
 ## Installation
 
-The first public WPT executable is in preparation. Linux x86-64 binaries will be available from [GitHub Releases](https://github.com/Wisevolve/Wisevolve-Potential-Trainer/releases).
+Linux x86-64 binaries are available from [GitHub Releases](https://github.com/Wisevolve/Wisevolve-Potential-Trainer/releases).
 
-Choose a build based on your GPU’s compute capability and your system’s glibc version. Make sure your NVIDIA driver supports the selected build. If both builds are compatible, we recommend **Modern**.
+Choose the first build in the table that matches your GPU compute capability, NVIDIA driver and glibc version. A separate CUDA Toolkit installation is not required.
 
-| Build | CUDA | Minimum glibc | GPU compute capabilities targeted |
-|---|---|---|---|
-| Modern | 12.8 | 2.28 | 7.0, 7.5, 8.0, 8.6, 8.9, 9.0, 10.0, 12.0 |
-| Legacy | 12.4 | 2.17 | 6.0, 6.1, 7.0, 7.5, 8.0, 8.6, 8.9, 9.0 |
+| Build | CUDA | Minimum NVIDIA driver | Minimum glibc | GPU compute capabilities targeted |
+|---|---|---|---|---|
+| Modern | 13.2 | R580 | 2.28 | 7.5, 8.0, 8.6, 8.9, 9.0, 10.0, 12.0 |
+| Compatible | 12.8 | 525.60.13 | 2.28 | 7.0, 7.5, 8.0, 8.6, 8.9, 9.0, 10.0, 12.0 |
+| Legacy | 12.4 | 525.60.13 | 2.17 | 6.0, 6.1, 7.0, 7.5, 8.0, 8.6, 8.9, 9.0 |
+
+The NVIDIA driver must also support your GPU model. We recommend **Modern** whenever compatible.
 
 Extract the archive to access `wpt`, `README.md` and `LICENSE`.
 
