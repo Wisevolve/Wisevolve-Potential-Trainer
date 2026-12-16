@@ -1,0 +1,127 @@
+Wisevolve Potential Trainer Proprietary Software License Agreement
+Version 1.2 — 15 December 2026
+==============================================================
+
+Copyright (c) 2026 Wisevolve. All rights reserved.
+
+This Wisevolve Potential Trainer Proprietary Software License Agreement
+("Agreement") governs the proprietary Wisevolve Potential Trainer software,
+including the WPT executable, training and prediction implementation, and
+associated proprietary materials (collectively, "WPT"). By installing,
+copying, or using WPT, you agree to this Agreement unless a separate written
+agreement with Wisevolve applies.
+
+1. License Grant
+----------------
+Subject to compliance with this Agreement, Wisevolve grants you a limited,
+non-exclusive, non-transferable, non-sublicensable license to:
+
+(a) install and run authorized binary copies of WPT, including on rented cloud
+    resources;
+(b) use this release of WPT free of charge for research, education,
+    evaluation, and commercial computational workloads, including paid
+    training or prediction work for clients when you initiate and control the
+    WPT jobs; and
+(c) develop and run software that interoperates with WPT through its documented
+    input and output file formats.
+
+You may use, analyze, publish, distribute, and commercialize the trained
+potentials, model files, predictions, and other computational results produced
+through lawful use of WPT. You may sell or license trained potentials and
+model files without paying Wisevolve royalties or a share of the proceeds.
+Wisevolve claims no ownership of your inputs, trained models, or results under
+this Agreement. Rights in third-party data or models remain subject to their
+applicable terms.
+
+Organizations may maintain a shared installation of WPT for internal use by
+their staff, students, visiting researchers, and contractors working on their
+behalf.
+
+General-purpose high-performance computing (HPC) centers, including commercial
+providers, may install WPT centrally for use through standard job schedulers
+or interactive sessions. They may charge their usual fees for compute time and
+storage without a WPT surcharge. This permission excludes WPT-specific
+services for third parties.
+
+2. Restrictions
+---------------
+Except where expressly permitted by this Agreement or by Wisevolve in writing
+or required by applicable law, you may not:
+
+(a) distribute, sublicense, sell, rent, lease, transfer, or make copies of WPT
+    available to third parties, including by bundling WPT with other software,
+    publishing cloud or container images containing WPT, or supplying hardware
+    with WPT preinstalled;
+(b) modify, adapt, translate, or create derivative works of the proprietary WPT
+    implementation;
+(c) reverse engineer, decompile, disassemble, or otherwise attempt to extract
+    the source code, non-public algorithms, or non-public implementation
+    details of WPT;
+(d) remove or alter copyright, trademark, license, or other proprietary notices;
+(e) circumvent technical restrictions or access controls protecting WPT; or
+(f) represent WPT or any substantial portion of WPT as your own software.
+
+Except for the shared computing arrangements expressly permitted in Section 1,
+you must obtain Wisevolve's prior written permission to let third parties
+submit, trigger, or control WPT training or prediction jobs through a website,
+API, or other service. This applies to free and paid services, including free
+research platforms.
+
+You may independently implement published methods and compatible file formats,
+benchmark WPT, and publish your results. Nothing in this Agreement limits a
+right that applicable law makes non-waivable.
+
+3. Third-Party Software
+-----------------------
+Third-party software distributed with or used by WPT, including the NVIDIA
+CUDA runtime and system libraries, remains subject to its own license terms.
+Nothing in this Agreement limits the rights those licenses grant you or
+relieves you of any obligations they impose.
+
+4. Ownership
+------------
+Wisevolve is the sole owner of WPT and all intellectual property rights
+in WPT, excluding the third-party software described in Section 3.
+Wisevolve reserves all rights not expressly granted to you in this Agreement.
+
+5. Updates and Support
+----------------------
+This Agreement does not obligate Wisevolve to provide maintenance, support,
+updates, upgrades, or future versions unless separately agreed in writing.
+
+6. Disclaimer of Warranty
+-------------------------
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, WPT IS PROVIDED "AS IS" AND
+"AS AVAILABLE", WITHOUT WARRANTIES OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING
+WITHOUT LIMITATION WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR
+PURPOSE, TITLE, NON-INFRINGEMENT, ACCURACY, OR UNINTERRUPTED OPERATION.
+
+7. Limitation of Liability
+--------------------------
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, WISEVOLVE
+SHALL NOT BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY,
+CONSEQUENTIAL, OR PUNITIVE DAMAGES, OR FOR LOSS OF PROFITS, REVENUE, DATA, OR
+BUSINESS, ARISING FROM OR RELATED TO WPT, EVEN IF ADVISED OF THE POSSIBILITY OF
+SUCH DAMAGES. WISEVOLVE'S AGGREGATE LIABILITY ARISING FROM OR RELATED TO WPT
+SHALL NOT EXCEED THE AMOUNT PAID BY YOU TO WISEVOLVE FOR WPT DURING THE TWELVE
+MONTHS PRECEDING THE EVENT GIVING RISE TO THE CLAIM, OR, IF NO AMOUNT WAS PAID,
+USD 100, TO THE EXTENT SUCH A LIMITATION IS PERMITTED BY APPLICABLE LAW.
+
+8. Termination
+--------------
+This Agreement terminates automatically if you materially breach it and fail to
+cure the breach where cure is legally required. Upon termination, you must stop
+using WPT and delete or destroy unauthorized copies, except where retention is
+required by law.
+
+9. Separate Agreements and Severability
+---------------------------------------
+A signed commercial, enterprise, academic, evaluation, or other written license
+agreement with Wisevolve supersedes this Agreement to the extent of any
+conflict. If any provision of this Agreement is held unenforceable, the
+remaining provisions remain in effect to the maximum extent permitted by law.
+
+10. No Implied Rights
+---------------------
+No rights are granted by implication, estoppel, or otherwise beyond those
+expressly stated in this Agreement.
